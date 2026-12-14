@@ -100,15 +100,20 @@
             <!-- Form -->
             <section id="pesan" class="card">
                 <h2>Kirim Pesan / Buku Tamu</h2>
-                <form action="#" method="POST" class="form-pesan">
+                <!-- DIUBAH: ditambahkan novalidate dan dihapus atribut required bawaan -->
+                <form action="#" method="POST" class="form-pesan" novalidate>
                     <p>
                         <label for="nama">Nama Lengkap:</label><br>
-                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+                        <!-- DITAMBAHKAN: tempat pesan error Nama -->
+                        <small class="error" id="error-nama"></small>
                     </p>
 
                     <p>
                         <label for="email">Email:</label><br>
-                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com">
+                        <!-- DITAMBAHKAN: tempat pesan error Email -->
+                        <small class="error" id="error-email"></small>
                     </p>
 
                     <p>
@@ -122,7 +127,9 @@
 
                     <p>
                         <label for="pesan-teks">Pesan:</label><br>
-                        <textarea id="pesan-teks" name="pesan-teks" rows="4" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+                        <textarea id="pesan-teks" name="pesan-teks" rows="4" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                        <!-- DITAMBAHKAN: tempat pesan error Pesan -->
+                        <small class="error" id="error-pesan"></small>
                     </p>
 
                     <p>
@@ -146,5 +153,7 @@
 
     </div>
 
+    <!-- DITAMBAHKAN: menghubungkan file JavaScript -->
+    <script src="4125024_vita aulidia-kontak.js"></script>
 </body>
 </html>
