@@ -15,22 +15,19 @@ body {
 /* ==================== PENERAPAN CSS GRID (LAYOUT UTAMA) ==================== */
 .layout-container {
     display: grid;
-    /* Menggunakan unit fr (Syarat 6) */
     grid-template-columns: 250px 1fr;
-    /* Pemetaan Area Grid (Syarat 1) */
     grid-template-areas: 
         "header  header"
         "nav     nav"
         "sidebar content"
         "footer  footer";
-    gap: 20px; /* Jarak antar area (Syarat 7) */
+    gap: 20px;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-/* Menentukan Elemen Ke Masing-Masing Area Grid */
 .header-profile {
-    grid-area: header; /* Syarat 2 */
+    grid-area: header;
 }
 
 .nav-area {
@@ -43,19 +40,19 @@ body {
 }
 
 .sidebar-area {
-    grid-area: sidebar; /* Syarat 3 */
+    grid-area: sidebar;
     height: fit-content;
 }
 
 .content-area {
-    grid-area: content; /* Syarat 4 */
+    grid-area: content;
     display: flex;
     flex-direction: column;
-    gap: 20px; /* Penggunaan Flexbox di dalam Content (Syarat 8) */
+    gap: 20px;
 }
 
 .footer-area {
-    grid-area: footer; /* Syarat 5 */
+    grid-area: footer;
 }
 
 /* ==================== STYLING KOMPONEN ==================== */
@@ -186,4 +183,21 @@ body {
 .footer-area a {
     color: #d63384;
     font-weight: bold;
+}
+
+/* ==================== DITAMBAHKAN: STYLING PESAN ERROR ==================== */
+.error {
+    color: #c2185b;
+    background-color: #ffe6f2;
+    border-left: 3px solid #d63384;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 8px;
+    margin-top: 6px;
+    border-radius: 4px;
+    display: block;
+}
+
+.error:empty {
+    display: none;
 }
